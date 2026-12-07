@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,6,11,20&height=220&section=header&text=Naidelyn%20V%C3%A1zquez%20Ortiz&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Open%20to%20Remote%20Work&descAlignY=58&descSize=17" alt="Naidelyn Vázquez Ortiz" />
 
+![Tron Grid](assets/tron-grid.gif)
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%F0%9F%92%BB;React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+Python;Building+real+products%2C+learning+fast+%F0%9F%9A%80;Endure+and+survive.+Keep+shipping." alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vazquez-ortiz-naidelyn-22268829a/)
@@ -97,6 +99,8 @@ Accessible inventory system with expiry tracking and dashboards.
 ![Profile Views](https://komarev.com/ghpvc/?username=NinaOrtiz1&label=Profile%20views&color=00E5FF&style=for-the-badge)
 
 **⭐ Thanks for visiting my profile — every repo here is something I learned along the way. 💜**
+
+![Fireflies](assets/fireflies.gif)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,6,11,20&height=120&section=footer&animation=fadeIn" alt="footer" />
 
