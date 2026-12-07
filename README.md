@@ -1,252 +1,103 @@
-<!-- ============================================================
-     README DE PERFIL — NAIDELYN VÁZQUEZ ORTIZ
-     ============================================================ --><div align="center">¡Hola! 👋 Soy Naidelyn Vázquez Ortiz 💜
+<div align="center">
 
-💻 Desarrolladora Full Stack en formación | 🎨 UX/UI | 🚀 Estudiante de TICs
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,6,11,20&height=220&section=header&text=Naidelyn%20V%C3%A1zquez%20Ortiz&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Open%20to%20Remote%20Work&descAlignY=58&descSize=17" alt="Naidelyn Vázquez Ortiz" />
 
-<p>
-  <i>Transformando ideas en proyectos, proyectos en experiencias y experiencias en aprendizaje.</i>
-</p><br><a href="https://www.linkedin.com/in/vazquez-ortiz-naidelyn-22268829a/">
-  <img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-<a href="https://github.com/NinaOrtiz1">
-  <img src="https://img.shields.io/badge/GitHub-NinaOrtiz1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-<a href="https://servicios.admodelutd.online/">
-  <img src="https://img.shields.io/badge/Proyecto-Web-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Proyecto Web">
-</a><br><br>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%F0%9F%92%BB;React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+Python;Building+real+products%2C+learning+fast+%F0%9F%9A%80;Endure+and+survive.+Keep+shipping." alt="Typing SVG" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Desarrollando%2C+aprendiendo+y+creciendo+%F0%9F%9A%80;Full+Stack+Developer+en+formaci%C3%B3n+%F0%9F%92%BB;Siempre+lista+para+un+nuevo+reto+%E2%9C%A8" alt="Typing SVG"></div>---
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vazquez-ortiz-naidelyn-22268829a/)
+[![GitHub](https://img.shields.io/badge/GitHub-NinaOrtiz1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NinaOrtiz1)
+[![Portfolio](https://img.shields.io/badge/Portfolio-D%26C_Live-00E5FF?style=for-the-badge&logo=vercel&logoColor=white)](https://d-c-one.vercel.app/)
+[![Open to Work](https://img.shields.io/badge/Open_to_Work-Remote_Junior_Roles-39FF14?style=for-the-badge&logo=rocket&logoColor=black)](https://www.linkedin.com/in/vazquez-ortiz-naidelyn-22268829a/)
 
-👩‍💻 Sobre mí
-
-¡Hola! Soy Naidelyn, estudiante y desarrolladora apasionada por la tecnología, el diseño y la creación de soluciones digitales. 💜
-
-Durante mi formación en Tecnologías de la Información y Comunicación (TICs) he tenido la oportunidad de trabajar con diferentes áreas del desarrollo de software, desde la creación de interfaces y experiencias de usuario hasta el desarrollo de APIs, bases de datos, seguridad y despliegue de aplicaciones.
-
-Me gusta aprender enfrentándome a retos reales. Cada error, proyecto y línea de código se ha convertido en una oportunidad para seguir creciendo como desarrolladora. 🚀
-
-«💡 Mi meta es crear tecnología que no solo funcione correctamente, sino que también sea útil, accesible y agradable para las personas.»
+</div>
 
 ---
 
-🛠️ Tecnologías con las que he trabajado
+## 🎮 PLAYER CARD
 
-«Estas son tecnologías y herramientas que he utilizado durante mis proyectos y formación académica. Siempre sigo aprendiendo. 🌱»
+| | |
+|---|---|
+| **🧑‍💻 Class** | Full-Stack Developer |
+| **📍 Spawn point** | Durango, México — working 100% remote |
+| **🎓 Level** | 10th semester, ICT Engineering — Universidad Tecnológica de Durango · TSU degree |
+| **⚡ Special ability** | Fast learner — self-taught, adapts quickly to new tech and workflows |
+| **🎯 Current quest** | Junior / Intern Full-Stack Developer — remote |
 
-🎨 Desarrollo Frontend
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite" />
-</p><div align="center">"HTML5" • "CSS3" • "JavaScript" • "TypeScript" • "React" • "Vite" • "Ant Design"
-
-</div>---
-
-⚙️ Desarrollo Backend
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php,python" />
-</p><div align="center">"Node.js" • "Express" • "PHP" • "Python" • "APIs REST" • "Autenticación JWT"
-
-</div>---
-
-🗄️ Bases de Datos
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql" />
-</p><div align="center">"MongoDB" • "MongoDB Atlas" • "Mongoose" • "MySQL" • "PostgreSQL" • "SQL"
-
-</div>---
-
-🏢 Sistemas Empresariales y ERP
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white" />
-</p><div align="center">"Odoo" • "ERP" • "Python" • "PostgreSQL"
-
-</div>«🌟 Actualmente he explorado la instalación y configuración de Odoo, conociendo cómo se integra con Python y PostgreSQL dentro de un sistema ERP empresarial.»
+> *“Endure and survive.” — and keep shipping.* 🕹️
 
 ---
 
-🛠️ Herramientas, DevOps y Despliegue
+## 👩‍💻 About Me
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode" />
-</p><div align="center">"Git" • "GitHub" • "Docker" • "Vercel" • "Render" • "Hostinger" • "Visual Studio Code"
+I'm a **Junior Full-Stack Developer** who builds real products, not just tutorials. I work across the whole stack — from accessible React interfaces to Node.js APIs, databases and deployment — and I've shipped systems that are actually in production.
 
-</div>---
+I learn fast, I'm self-taught, and I adapt easily to new technologies and ways of working. Right now I'm looking for a **100% remote junior or intern role** where I can keep growing as a developer.
 
-🎨 Diseño, UX/UI y Accesibilidad
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=figma" />
-</p><div align="center">"Figma" • "UX Research" • "UI Design" • "Accesibilidad Web" • "Responsive Design"
-
-</div>---
-
-🔐 Seguridad y Calidad de Software
-
-<div align="center">🛡️ "Pruebas de seguridad" • 🔎 "Análisis de vulnerabilidades" • 🧪 "Testing" • 📋 "Documentación"
-
-</div>He tenido la oportunidad de conocer y explorar herramientas y conceptos relacionados con la seguridad informática y calidad de software, como parte de mi formación académica.
+- 🔭 Currently building and improving real-world projects
+- 🌱 Currently leveling up: advanced TypeScript, backend architecture, Python & Docker
+- 💬 Ask me about: React, Node.js/Express, Python/Django, PHP/Laravel, MySQL & MongoDB
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/vazquez-ortiz-naidelyn-22268829a/)
 
 ---
 
-🚀 Proyectos destacados
+## 🛠️ Tech Stack
 
-💡 D&C Innovación
+### 🎨 Frontend
+![HTML5](https://skillicons.dev/icons?i=html,css,js,ts,react,vite)
+![Figma](https://skillicons.dev/icons?i=figma)
 
-«Una plataforma digital orientada a apoyar un emprendimiento mediante tecnología, automatización y herramientas inteligentes.»
+### ⚙️ Backend
+![Backend](https://skillicons.dev/icons?i=nodejs,express,php,python,django,laravel)
 
-Este proyecto representa una de mis experiencias más completas en desarrollo Full Stack, ya que he trabajado en diferentes partes del proceso de construcción de una aplicación.
+### 🗄️ Databases
+![Databases](https://skillicons.dev/icons?i=mysql,mongodb,postgres)
 
-✨ Características y aprendizajes
-
-- 🔐 Sistema de autenticación y gestión de usuarios
-- ⚛️ Frontend desarrollado con React y TypeScript
-- ⚙️ Backend con Node.js y Express
-- 🍃 Base de datos MongoDB mediante Mongoose
-- 📊 Dashboard para visualizar información
-- 🔗 Desarrollo y consumo de APIs
-- 🤖 Exploración de Inteligencia Artificial para atención al cliente
-- ☁️ Configuración y preparación para despliegue
-
-Tecnologías principales:
-
-"React" · "TypeScript" · "Node.js" · "Express" · "MongoDB" · "Mongoose" · "JWT"
+### 🧰 Tools, DevOps & Deployment
+![Tools](https://skillicons.dev/icons?i=git,github,docker,vercel,vscode)
 
 ---
 
-🏥 Sistema de Gestión Hospitalaria
+## 🚀 Featured Projects
 
-«Proyecto enfocado en mejorar la experiencia y accesibilidad de un sistema de gestión de inventario hospitalario.»
+### 💡 D&C Innovation Studio
+AI-assisted design platform — full-stack, built end to end.
+`React 19` `TypeScript` `Node.js` `Express` `MongoDB Atlas` `JWT` `RBAC` `Tailwind`
+🔗 **Live:** https://d-c-one.vercel.app/
 
-🏥 Funcionalidades
+### 🏗️ Web System for a Construction Company
+Full-stack system in **production** — 7 normalized tables, auth with bcrypt, prepared statements, deployed with HTTPS.
+`React` `PHP` `MySQL` `Hostinger`
 
-- 📦 Gestión y control de productos
-- ⚠️ Identificación de productos próximos a caducar
-- ➕ Registro de entradas y salidas
-- 📊 Dashboard con información relevante
-- ♿ Funciones enfocadas en accesibilidad
-- 🌙 Interfaz con opciones visuales claras y oscuras
+### 🔐 Bufalito — IoT Key-Locker System
+Smart locker with RFID access and camera monitoring. I was Scrum Master and Product Owner.
+`React` `React Native` `TypeScript` `Python` `Django` `MongoDB` `ESP32-CAM` `RFID`
 
-Tecnologías:
-
-"React" · "Vite" · "TypeScript" · "Ant Design" · "UX/UI"
-
----
-
-🏢 Exploración e instalación de Odoo
-
-Durante mi formación también he trabajado con la instalación y configuración de Odoo, explorando el funcionamiento de un sistema ERP y su entorno tecnológico.
-
-🔧 Tecnologías relacionadas
-
-- 🐍 Python
-- 🐘 PostgreSQL
-- 🏢 Odoo ERP
-- 💻 Entornos virtuales y configuración de dependencias
-
-Esta experiencia me permitió conocer una perspectiva diferente del desarrollo de software: los sistemas empresariales y modulares.
+### 🏥 Hospital Inventory Management System
+Accessible inventory system with expiry tracking and dashboards.
+`React` `Vite` `TypeScript` `Ant Design` `UX/UI`
 
 ---
 
-🗃️ Proyectos de Bases de Datos
+## 📊 Stats & Activity
 
-He trabajado con diferentes sistemas de bases de datos, realizando prácticas de creación, migración, consultas y administración.
+<div align="center">
 
-Tecnologías exploradas
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NinaOrtiz1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NinaOrtiz1&layout=compact&theme=tokyonight&hide_border=true)
 
-- 🐬 MySQL
-- 🐘 PostgreSQL
-- 🍃 MongoDB
-- 🛠️ DBeaver
-- 📊 pgAdmin
+![Streak](https://streak-stats.demolab.com/?user=NinaOrtiz1&theme=tokyonight&hide_border=true)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=NinaOrtiz1&theme=tokyo-night&hide_border=true&area=true)
 
-Conceptos trabajados: "SQL" · "Consultas" · "Relaciones" · "Migraciones" · "Diseño de bases de datos"
+</div>
 
 ---
 
-🌐 Servicios ADMODEL
+<div align="center">
 
-Proyecto universitario enfocado en el desarrollo de una plataforma web y la aplicación de conocimientos adquiridos durante mi formación.
+![Profile Views](https://komarev.com/ghpvc/?username=NinaOrtiz1&label=Profile%20views&color=00E5FF&style=for-the-badge)
 
-💻 Experiencia obtenida
+**⭐ Thanks for visiting my profile — every repo here is something I learned along the way. 💜**
 
-- 🔐 Sistemas de autenticación
-- 🗄️ Bases de datos relacionales
-- 📱 Interfaces responsivas
-- 💻 Desarrollo web
-
-🌐 Ver proyecto: https://servicios.admodelutd.online/
-
----
-
-📚 Mi camino en TICs
-
-Durante mi formación he tenido la oportunidad de aprender y trabajar en diferentes áreas de la informática:
-
-💻 Área| 🚀 Experiencias y conocimientos
-🌐 Desarrollo Web| Frontend y Backend
-⚛️ Aplicaciones| React, APIs y aplicaciones Full Stack
-🗄️ Bases de Datos| SQL y NoSQL
-🏢 Sistemas Empresariales| Odoo y ERP
-🎨 UX/UI| Diseño, investigación y accesibilidad
-🔐 Seguridad| Conceptos y herramientas de análisis
-🐳 DevOps| Docker y despliegue de aplicaciones
-📋 Gestión de Proyectos| Agile, Scrum, Sprints y User Stories
-📊 Documentación| Diagramas, pruebas y documentación técnica
-
----
-
-🌱 Actualmente estoy aprendiendo y fortaleciendo
-
-⚛️ React y TypeScript avanzado
-⚙️ Arquitectura Backend y desarrollo de APIs
-🐍 Python y desarrollo de aplicaciones
-🏢 Odoo y sistemas ERP
-🗄️ Diseño y administración de bases de datos
-🔐 Seguridad en aplicaciones web
-🐳 Docker y despliegue de proyectos
-🎨 UX/UI y accesibilidad
-🤖 Inteligencia Artificial aplicada a proyectos
-
----
-
-📊 Mi actividad en GitHub
-
-<div align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=NinaOrtiz1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estadísticas de GitHub" /><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NinaOrtiz1&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más utilizados" /><br><br>
-
-<img src="https://streak-stats.demolab.com/?user=NinaOrtiz1&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" /><br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NinaOrtiz1&theme=tokyo-night&hide_border=true&area=true" alt="Gráfica de actividad" /></div>---
-
-🎯 Mi enfoque
-
-Actualmente estoy enfocada en seguir creciendo como desarrolladora Full Stack, fortaleciendo mis conocimientos técnicos y participando en proyectos que me permitan aprender de situaciones reales.
-
-✨ Mis objetivos
-
-- 🚀 Crear proyectos completos de principio a fin.
-- 💻 Fortalecer mis conocimientos en Backend.
-- 🗄️ Seguir aprendiendo sobre bases de datos.
-- 🐍 Profundizar en Python y sistemas empresariales como Odoo.
-- 🔐 Aprender más sobre seguridad informática.
-- 🎨 Crear interfaces accesibles y centradas en las personas.
-- 🤝 Participar en proyectos y colaborar con otros desarrolladores.
-
----
-
-<div align="center">💜 Mi filosofía
-
-"No necesito saberlo todo para comenzar, solo necesito seguir aprendiendo para llegar más lejos." 🚀
-
-<br><p>
-  💌 Abierta a aprender, colaborar y enfrentar nuevos desafíos.
-</p><img src="https://komarev.com/ghpvc/?username=NinaOrtiz1&label=Visitas%20al%20perfil&color=8B5CF6&style=for-the-badge" alt="Visitas al perfil"><br><br>
-
-⭐ ¡Gracias por visitar mi perfil!
-
-Cada repositorio representa algo que aprendí en el camino. 💻💜
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,6,11,20&height=120&section=footer&animation=fadeIn" alt="footer" />
 
 </div>
